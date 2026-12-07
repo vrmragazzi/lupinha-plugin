@@ -1,0 +1,13 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "lupinha",
+  "version": "1.0.0",
+  "description": "Search physical products sold on Shopee Brazil, with today's price, ratings and a link to the store.",
+  "author": {
+    "name": "Lupinha",
+    "url": "https://lupinha.com.br/"
+  },
+  "homepage": "https://lupinha.com.br/",
+  "license": "MIT",
+  "keywords": ["shopping", "products", "shopee", "brazil"]
+}
